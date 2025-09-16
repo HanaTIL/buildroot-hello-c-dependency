@@ -1,0 +1,1 @@
+The dependency for the C example project for Buildroot
